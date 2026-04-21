@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You 💛</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* sections */
+section {
+  min-height: 100vh;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 25px;
+  text-align: center;
+}
+
+.active {
+  display: flex;
+  animation: fade 1s ease;
+}
+
+@keyframes fade {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+h1 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 90%;
+}
+
+/* button */
+button {
+  padding: 12px 20px;
+  border: none;
+  background: #ff4b7d;
+  color: white;
+  font-size: 16px;
+  border-radius: 30px;
+  margin-top: 25px;
+  cursor: pointer;
+  width: 80%;
+  max-width: 260px;
+}
+
+/* letter box */
+.letter {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 600px;
+  max-height: 60vh;
+  overflow-y: auto;
+  text-align: left;
+  line-height: 1.8;
+}
+
+/* hearts */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  animation: floatUp 5s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  0% {transform: translateY(0); opacity: 1;}
+  100% {transform: translateY(-100vh); opacity: 0;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 1 Intro -->
+<section class="active" id="s1">
+  <h1>Before anything… 💛</h1>
+  <p>I just want you to see this</p>
+  <button onclick="next(2)">Tap when you're ready</button>
+</section>
+
+<!-- 2 Wish -->
+<section id="s2">
+  <h1>Happy Birthday 🎂</h1>
+  <p id="typeText"></p>
+  <button onclick="next(3)">Continue</button>
+</section>
+
+<!-- 3 Letter -->
+<section id="s3">
+  <h1>For You 💛</h1>
+
+  <div class="letter">
+    <p>
+      Happy Birthday Lassi 💛<br><br>
+
+      I don’t even know where to start… but I didn’t want this day to pass without telling you how much you mean to me.<br><br>
+
+      You’re not just someone I talk to… you’re someone who became a part of my everyday life, my thoughts, my moods, my small happy moments. And I truly value that more than I usually show.<br><br>
+
+      Lately, things haven’t felt the same between us… and I’ve been thinking about it a lot.<br><br>
+
+      If I hurt you in any way, I’m really sorry. Not just because I feel bad… but because you never deserved that from me.<br><br>
+
+      I never wanted distance between us. I never wanted things to feel heavy or uncomfortable.<br><br>
+
+      Honestly, I miss how we used to talk so easily… how everything felt normal and light.<br><br>
+
+      I’m not writing this to force anything or make things awkward. I just wanted to be honest with you—because what we have matters to me.<br><br>
+
+      No matter what happens, I’ll always wish the best for you. I’ll always be someone who cares about you genuinely.<br><br>
+
+      And if there’s even a small chance… I’d really like to fix things and go back to how we were, or even better.<br><br>
+
+      Lasya nenu hurt chesanu naku telsu but na situation appudu na mind lo em alochisthunano ento em teldhu. appudu nak just alone ga vundali anipichindi edho okaa mood lo vunde, nak elaa situation ni handle cheyalo teliyaledh infact em artham avaledhey,bayam vesindi.andharu share cheskoledh anee antunaru but evaru alochinchatledh endhuk anesi. no one is understanding from my point of view. I cant understand everyone everytine na. naku vuntadhi kadha na hard times lo na silence ni artham cheskunevallu vuntaru anii. chinapati nundi em ayina tough situation jarigithey nen okaa dhaney vunanu alaa alavatu ayipoyindi naku. only happy moments andharitho share cheskuntuna but when it comes to tough and my bad,sad feelings calm ayipothuna nalo nenu anukoni okaa dhani vundadam alavatu ayindi. idhii chinapati nundi vuna alavateyy.Nvuu hurt ayav anii nak telsu kopam vundi anii kuda telsu but nvuu artham cheskuntav anii anukunane kani cheskovatledh. nen ninu em ananu nvuu artham cheskoledh ante nenu entha hurt chesanoo kadha ninu andhukey kadha nvuu artham cheskoleka pothunavv.Nak elaa correct cheyalo teliyatledhey mana madhya ee distance ni. Nakk mali aa bond kavali please kopam vunte titeseyi lasya calm ga vundaku normal friends laga matladaku elanoo vundi naku. Nenu expressive kadhey nen cheppukolenu chinapati nundi chusthuna kadha nanu nenu, asala okati chepali anukunta kani adhi chepalenu. even nana tho anii chepali anulunta matldali anii veltha kani em matldalenu.inka nak artham ayindi i cant anesi,praathi sari ilaa nanu neny hurt cheskuntuna. chala face chesaneyy chusanu kuda,inka inthey anesi vunna.please forgive. Nvuu artham cheskuntavv anii anukuntunaa.
+
+      But today is about you.<br><br>
+
+      I hope you smile a lot, laugh freely, and feel truly happy today… because you deserve that and so much more.<br><br>
+
+      Happy Birthday once again 💛<br><br>
+
+      — From someone who truly cares about you
+    </p>
+  </div>
+
+  <button onclick="next(4)">One last thing</button>
+</section>
+
+<!-- 4 Final -->
+<section id="s4">
+  <h1>Just this 💛</h1>
+  <p>
+    No matter what… I’m always here for you.<br><br>
+    Take your time, I’ll respect that.<br><br>
+    I just hope this made you smile… even a little.
+  </p>
+  <button onclick="hearts()">Tap here 🎉</button>
+</section>
+
+<script>
+function next(num) {
+  document.querySelectorAll("section").forEach(s => s.classList.remove("active"));
+  document.getElementById("s" + num).classList.add("active");
+
+  if(num === 2) typeWriter(
+    "You are one of the most special person in my life… and I truly mean that 💛 You’re my first best friend, and no one can ever take your place."
+  );
+}
+
+function typeWriter(text) {
+  let i = 0;
+  let speed = 35;
+  let el = document.getElementById("typeText");
+  el.innerHTML = "";
+
+  function typing() {
+    if (i < text.length) {
+      el.innerHTML += text[i];
+      i++;
+      setTimeout(typing, speed);
+    }
+  }
+  typing();
+}
+
+function hearts() {
+  for (let i = 0; i < 30; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (18 + Math.random() * 20) + "px";
+    heart.style.animationDuration = (3 + Math.random() * 2) + "s";
+
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+  }
+
+  setTimeout(() => {
+    alert("Happy Birthday Sony 💛");
+  }, 1200);
+}
+</script>
+
+</body>
+</html>
